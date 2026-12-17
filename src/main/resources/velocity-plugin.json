@@ -1,0 +1,26 @@
+{
+  "id": "velocitab",
+  "name": "Velocitab",
+  "version": "${version}",
+  "description": "${description}",
+  "url": "https://william278.net/project/velocitab",
+  "authors": [
+    "William278",
+    "AlexDev03"
+  ],
+  "dependencies": [
+    {
+      "id": "luckperms",
+      "optional": true
+    },
+    {
+      "id": "papiproxybridge",
+      "optional": true
+    },
+    {
+      "id": "miniplaceholders",
+      "optional": true
+    }
+  ],
+  "main": "net.william278.velocitab.Velocitab"
+}
